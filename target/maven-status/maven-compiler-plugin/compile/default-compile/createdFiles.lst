@@ -1,0 +1,16 @@
+com\mycompany\smartcampusapi\model\SensorReading.class
+com\mycompany\smartcampusapi\resource\SensorReadingResource.class
+com\mycompany\smartcampusapi\model\Room.class
+com\mycompany\smartcampusapi\SmartCampusAPI.class
+com\mycompany\smartcampusapi\exception\LinkedResourceNotFoundException.class
+com\mycompany\smartcampusapi\model\Sensor.class
+com\mycompany\smartcampusapi\resource\RoomResource.class
+com\mycompany\smartcampusapi\filter\ApiLoggingFilter.class
+com\mycompany\smartcampusapi\resource\SensorResource.class
+com\mycompany\smartcampusapi\exception\RoomNotEmptyException.class
+com\mycompany\smartcampusapi\exception\SensorUnavailableException.class
+com\mycompany\smartcampusapi\exception\GenericExceptionMapper.class
+com\mycompany\smartcampusapi\exception\LinkedResourceNotFoundMapper.class
+com\mycompany\smartcampusapi\exception\RoomNotEmptyMapper.class
+com\mycompany\smartcampusapi\exception\SensorUnavailableMapper.class
+com\mycompany\smartcampusapi\db\DataStore.class

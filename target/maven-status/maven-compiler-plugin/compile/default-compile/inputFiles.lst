@@ -1,0 +1,16 @@
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\resource\SensorReadingResource.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\SmartCampusAPI.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\resource\RoomResource.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\SensorUnavailableMapper.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\filter\ApiLoggingFilter.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\RoomNotEmptyException.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\LinkedResourceNotFoundMapper.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\model\Sensor.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\resource\SensorResource.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\RoomNotEmptyMapper.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\LinkedResourceNotFoundException.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\GenericExceptionMapper.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\exception\SensorUnavailableException.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\model\Room.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\db\DataStore.java
+C:\Users\Kerem\OneDrive\Documents\NetBeansProjects\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\model\SensorReading.java
